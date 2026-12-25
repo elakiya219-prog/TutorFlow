@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+tutorflow.db
+.env
+.streamlit/secrets.toml
